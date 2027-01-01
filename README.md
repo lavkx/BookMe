@@ -23,3 +23,21 @@ BookME is a MERN stack SaaS booking and scheduling platform that lets businesses
 ### Frontend
 - **Framework:** React (Vite)
 - **Styling:** Tailwind CSS
+
+## Project Structure
+
+BOOKME/
+├── backend/
+│   ├── config/
+│   │   └── db.js
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   │   └── User.js
+│   ├── routes/
+│   ├── utils/
+│   ├── .env
+│   ├── package.json
+│   └── server.js
+└── frontend/
+    └── 
