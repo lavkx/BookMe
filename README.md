@@ -19,3 +19,7 @@ BookME is a MERN stack SaaS booking and scheduling platform that lets businesses
 - **Integrations:** `googleapis` (Google Calendar), `stripe`
 - **Utilities:** `cors`, `dotenv`
 - **Dev Tools:** `nodemon`, `eslint`
+
+### Frontend
+- **Framework:** React (Vite)
+- **Styling:** Tailwind CSS
