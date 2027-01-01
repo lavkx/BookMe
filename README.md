@@ -10,3 +10,12 @@ BookME is a MERN stack SaaS booking and scheduling platform that lets businesses
 - **RESTful Backend API** — Built with Node.js, Express, and MongoDB (Mongoose).
 
 ## Tech Stack
+
+### Backend
+- **Runtime:** Node.js (ES Modules)
+- **Framework:** Express
+- **Database:** MongoDB & Mongoose
+- **Authentication:** `jsonwebtoken`, `bcryptjs`
+- **Integrations:** `googleapis` (Google Calendar), `stripe`
+- **Utilities:** `cors`, `dotenv`
+- **Dev Tools:** `nodemon`, `eslint`
