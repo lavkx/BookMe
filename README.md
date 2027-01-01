@@ -8,3 +8,5 @@ BookME is a MERN stack SaaS booking and scheduling platform that lets businesses
 - **Google Calendar Integration** — Connect Google Calendar (`googleapis`) to sync bookings and refresh tokens.
 - **Payments & Payout Details** — Stripe payment integration and payout configuration (account holder name, bank name, last 4 digits, IFSC, UPI ID).
 - **RESTful Backend API** — Built with Node.js, Express, and MongoDB (Mongoose).
+
+## Tech Stack
